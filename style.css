@@ -1,0 +1,837 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.glxavor{
+    max-width: 1002.34px;
+    margin: auto;
+}
+.skizb{
+    height:58.76px ;
+    display: flex;
+}
+.vernagir{
+    display: flex;
+    height: 16.71px;
+    width: 107.54px;
+    justify-content: center;
+    align-items: center;
+    margin-left: 130.16px;
+    margin-top: 21.025px;
+}
+.logo{
+    width: 24.36px;
+    height: 16.71px;
+}
+.anun{
+    width: 77.61;
+    height: 14.38;
+    color: rgba(38, 50, 56, 1);
+}
+.navigation{
+    width: 650.48px;
+    height: 36.49px;
+    margin-left: 43.85px;
+    display: flex;
+    margin-top: 11.14px;
+}
+a{
+    text-decoration: none;
+    color: rgba(77, 77, 77, 1);
+}
+nav{
+    padding-left: 133px;
+    padding-top: 9.74px;
+}
+.home{
+    padding-inline: 16px;
+    height: 17px;
+}
+.features{
+    height: 17px;
+    width: 47px;
+    margin-left: 16.71px;
+}
+.community{
+    height: 62px;
+    height: 17px;
+    margin-left: 16.71px;
+}
+.blog{
+    height: 17px;
+    width: 24px;
+    margin-left: 16.71px;
+}
+.pricing{
+    width: 37px;
+    height: 17px;
+    margin-left: 16.71px;
+}
+.registor{
+    height: 36.49px;
+    width: 133.25px;
+    margin-left: 22.27px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: rgba(76, 175, 79, 1);
+    border-radius: 2.78px;
+    color: white;
+}
+.mas2{
+    background-color: rgba(245, 247, 250, 1);
+    width:1002.34px ;
+    height:416.9px ;
+    
+}
+.lesson{
+    font-size: 44.55px;
+    color: rgba(77, 77, 77, 1);
+}
+.from{
+    font-size: 44.55px;
+    color: rgba(76, 175, 79, 1);
+}
+.where{
+    font-size: 11.14px;
+    color: rgba(113, 113, 113, 1);
+}
+.registor2{
+    width: 89.55px;
+    height: 36.49px;
+    background-color: rgba(76, 175, 79, 1);
+    border-radius: 2.78px;
+    font-size: 11.14px;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.ajmas{
+    width: 457.32px;
+    height: 192.9px;
+    margin-left: 100.23px;
+    margin-top: 112.02px;
+    
+}
+.komp{
+    width: 272.16px;
+    height: 283.3px;
+    margin-left:  72.39px ;
+    margin-top: 66.82px;
+}
+.keter{
+    width: 32.02px;
+    height: 6.96px;
+    margin-left: 497.69px;
+    margin-top: 48.72px;
+    display: flex;
+}
+.nkartext{
+    display: flex;
+    height: min-content;
+    width: max-content;
+}
+.ket1{
+    width: 6.96px;
+    height: 6.96px;
+    border-radius: 50%;
+    background-color: #4CAF4F;
+    
+}
+.ket2{
+    width: 6.96px;
+    height: 6.96px;
+    border-radius: 50%;
+    background-color: #4CAF4F ;
+    opacity: 30%;
+    margin-left:5.57px;
+}
+.mas3{
+    width:1002.34px ;
+    height: 132.92px;
+    margin-top: 27.84px;
+    
+}
+.texth5{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: #4D4D4D;
+    font-size: 25.06px;
+}
+.textp{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: #717171;
+    font-size: 11.14px;
+    margin-top: 5.57px;
+}
+.nkarlogo{
+    margin-top: 11.14px;
+    width: 801.87px;
+    height: 68.21px;
+    margin-left: 100.23px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo1{
+    margin-right: 94.67px;
+}
+.logo2{
+    margin-right:94.67px;
+}
+.logo3{
+    margin-right:94.67px ;
+}
+.logo4{
+    margin-right:94.67px ;
+}
+.logo5{
+    margin-right:94.67px ;
+}
+.logo6{
+    margin-right:94.67px ;
+}
+
+.mas4{
+    height: 291.8px;
+    width: 1002.34px;
+    margin-top: 27.84px;
+
+}
+.manage{
+    width: 1002.34px;
+    height: 84.57px;
+}
+.manage > h2{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size:25.06px ;
+    color:#4D4D4D ;
+}
+.manage > p{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: #717171;
+    font-size: 11.14px;
+    margin-top: 5.57px;
+}
+.ankaptexter{
+    width: 1002.34px;
+    height:196.1px ;
+    margin-top: 11.14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.text1{
+    width: 208.12px;
+    height: 182.1px;
+    
+}
+.text2{
+    width: 208.12px;
+    height:196.1px ;
+    margin-left: 88.75px;
+    margin-right: 88.75px;
+}
+.text3{
+    width: 208.12px;
+    height: 182.1px;
+}
+.text1 > img{
+    width: 45.24px;
+    height: 38.98px;
+    margin-left: 81.44px;
+    margin-top: 16.71px;
+}
+.membership{
+    width: 185.85px;
+    height: 51px;
+    text-align: center;
+    margin-top: 11.14px;
+    font-size: 19.49px;
+    color: #4D4D4D;
+    margin-left:11.14px ;
+    
+}
+.our{
+    width: 174.71px;
+    height: 42px;
+    font-size: 9.74px;
+    color: #717171;
+    margin-left: 16.71px;
+    margin-top: 5.57px;
+    text-align: center;
+}
+.text2 > img{
+    width: 45.24px;
+    height: 38.98px;
+    margin-left: 81.44px;
+    margin-top: 16.71px;
+}
+.national{
+    width: 185.85px;
+    height: 51px;
+    text-align: center;
+    margin-top: 11.14px;
+    font-size: 19.49px;
+    color: #4D4D4D;
+    margin-left:11.14px ;
+}
+.our2{
+    width: 167.06px;
+    height: 56px;
+    font-size: 9.74px;
+    color: #717171;
+    margin-left: 20.53px;
+    margin-top: 5.57px;
+    text-align: center;
+}
+.text3 > img{
+    width: 45.24px;
+    height: 38.98px;
+    margin-left: 81.44px;
+    margin-top: 16.71px;
+}
+.club{
+    width: 160.79px;
+    height: 51px;
+    text-align: center;
+    margin-top: 11.14px;
+    font-size: 19.49px;
+    color: #4D4D4D;
+    margin-left:23.67px 
+}
+.our3{
+    width: 174.71px;
+    height: 42px;
+    font-size: 9.74px;
+    color: #717171;
+    margin-left: 16.71px;
+    margin-top: 5.57px;
+    text-align: center;
+}
+.mas5{
+    width: 1002.34px;
+    height: 301.4px;
+    margin-top: 26.33px;
+    display: flex;
+}
+.mas5 > img{
+    width: 307.66px;
+    height: 301.4px;
+    margin-left: 100.23px;
+}
+.mas5imej{
+    width: 460.1px;
+    height: 187.9px;
+    margin-top: 56.75px;
+    margin-left: 34.11px ;
+}
+.year{
+    color: #4D4D4D;
+    font-size: 25.06px;
+    width: 418.34px;
+    height: 62px;
+}
+.lorem{
+    color: #717171;
+    font-size: 9.74px;
+    margin-top: 11.14px;
+}
+.more{
+    color: white;
+    width: 105.55px;
+    height: 36.49px;
+    background-color: #4CAF4F;
+    margin-top: 22.27px;
+    font-size: 11.14px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 2.78px;
+}
+.mas6{
+    width: 1000.34px;
+    height: 202.94px;
+    background-color: #F5F7FA;
+    margin-top: 33.41px;
+    display: flex;
+}
+.mas6mej{
+    width: 357.88px;
+    height: 84.57px;
+    margin-left: 100.23px;
+    margin-top: 59.19px;
+}
+.mas6mej > h2{
+    font-size: 25.06px;
+    width: 284px;
+    height: 62px;
+    color: #4D4D4D;
+}
+spam{
+    color: #4CAF4F;
+}
+.mas6mej > p{
+    font-size: 11.14px;
+    width: 375.88px;
+    height: 17px;
+    color: #18191F;
+    margin-top: 5.57px;
+}
+.mas6img{
+    width: 375.88px;
+    height: 113.84px;
+    margin-top: 44.55px;
+    margin-left: 50.12px;
+}
+.arajisharq{
+    width: 375.88px;
+    height: 43px;
+    display: flex;
+
+}
+.tver1{
+    color: #4D4D4D ;
+    font-size: 19.49px;
+    width: 132.95px;
+    height: 26px;
+}
+.texttveri1{
+    color: #717171;
+    font-size: 11.14px;
+    width: 132.95px;
+    height: 17px;
+}
+.tver2{
+    color: #4D4D4D ;
+    font-size: 19.49px;
+    width: 132.95px;
+    height: 26px;
+}
+.texttveri2{
+    color: #717171;
+    font-size: 11.14px;
+    width: 132.95px;
+    height: 17px;
+}
+
+.clubs{
+    margin-left: 20.88px;
+}
+.erkrordsharq{
+    width: 375.88px;
+    height: 43px;
+    display: flex;
+    margin-top: 27.84px;
+}
+.tver3{
+    color: #4D4D4D ;
+    font-size: 19.49px;
+    width: 132.95px;
+    height: 26px;
+}
+.texttveri3{
+    color: #717171;
+    font-size: 11.14px;
+    width: 132.95px;
+    height: 17px;
+}
+.tver4{
+    color: #4D4D4D ;
+    font-size: 19.49px;
+    width: 132.95px;
+    height: 26px;
+}
+.texttveri4{
+    color: #717171;
+    font-size: 11.14px;
+    width: 132.95px;
+    height: 17px;
+}
+.payments{
+    margin-left: 20.88px;
+}
+.mas7{
+    width: 1002.34px;
+    height: 301.68px;
+    margin-top: 33.41px;
+    display: flex;
+}
+.axjkanovnkar{
+    width: 307.34px;
+    height: 301.68px;
+    margin-left: 100.23px;
+}
+.how2{
+    color: #4D4D4D;
+    font-size: 25.06px;
+    width: 418.34px;
+    height: 62px;
+}
+.mas7imej{
+    margin-left: 34.43px;
+    width: 460.1px;
+    height: 215.9px;
+    margin-top: 42.89px;
+}
+.donec2{
+    color: #717171;
+    font-size: 9.74px;
+    margin-top: 11.14px;
+    width: 418.34px;
+    height: 84px;
+}
+.more2{
+    color: white;
+    width: 105.55px;
+    height: 36.49px;
+    background-color: #4CAF4F;
+    margin-top: 22.27px;
+    font-size: 11.14px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 2.78px;
+}
+.mas8{
+    background-color: #F5F7FA;
+    height: 271.46px;
+    width: 1002.34px;
+    margin-top: 33.41px;
+    display: flex;
+}
+.tesla{
+    width: 226.92px;
+    height: 226.92px;
+    margin-left: 100.23px;
+    margin-top: 22.27px;
+    border-radius: 5.57px;
+}
+.mas8imej{
+    width: 520.66px;
+    height: 226.39px;
+    margin-top: 22.54px;
+    margin-left: 54.29px;
+
+}
+.maecenas{
+    color: #717171;
+    font-size: 11.14px;
+    width: 520.66px;
+    height: 117px;
+}
+.smith{
+    color: #4CAF4F;
+    width: 520.66px;
+    height: 20px;
+    font-size: 13.92px;
+    margin-top: 11.14px;
+}
+.british{
+    color: #89939E;
+    font-size: 11.14px;
+    margin-top: 5.57px;
+    height: 17px;
+    width: 520.66px;
+}
+.logo1mas8{
+    width: 27.84px;
+    height: 27.84px;
+}
+.logo2mas8{
+    width: 27.84px;
+    height: 19.49px;
+    margin-left: 28.54px;
+}
+.logo3mas8{
+    width: 38.28px;
+    height: 20.88px;
+    margin-left: 28.54px;
+}
+.logo4mas8{
+    width: 32.72px;
+    height: 20.19px;
+    margin-left: 28.54px;
+}
+.logo5mas8{
+    width: 28.54px;
+    height: 18.79px;
+    margin-left: 28.54px;
+}
+.logo6mas8{
+    width: 36.2px;
+    height: 13.92px;
+    margin-left: 28.54px;
+}
+.mas8img{
+    margin-top: 22.27px;
+    width: 520.66px;
+    height: 33.1px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.meet{
+    width: 155.22px;
+    height: 31.44px;
+    color: #4CAF4F;
+    font-size: 13.92px;
+    margin-left: 22.27px;
+    text-align: center;
+    margin-top: 10.71px;
+}
+.mas9{
+    width: 1002.34px;
+    height: 354.51px;
+    margin-top: 33.41px;
+}
+.mas9text{
+    width: 772.64px;
+    height: 87.57px;
+    margin-left: 114.85px;
+    text-align: center;
+}
+.caring{
+    color: #4D4D4D;
+    font-size: 25.06px;
+    width: 772.64px;
+    height: 31px;
+}
+.nextcent{
+    width: 437.13px;
+    height: 51px;
+    color: #717171;
+    font-size: 11.14px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5.57px;
+}
+.mas9imej{
+    height: 255.8px;
+    width: 1002.34px;
+    margin-top: 11.14px;
+    display: flex;
+}
+.nkar1text9{
+    width: 256.15px;
+    height: 255.8px;
+    margin-left: 100.23px;
+   
+}
+.nstacmard{
+    width: 256.15px;
+    height: 199.08px;
+    border-radius: 5.57px;
+}
+.text9imej1{
+    height: 123.55px;
+    width: 220.65px;
+    background-color: #F5F7FA ;
+    text-align: center;
+    border-radius: 5.57px;
+    position: relative;
+    bottom: 80px;
+    left: 17.75px;
+    padding: 11.14px;
+}
+.creating{
+    color: #717171;
+    font-size: 13.92px;
+    height: 59px;
+    width:198.38px ;
+}
+.readmore{
+    color: #4CAF4F;
+    font-size: 13.92px;
+    width: 198.38px;
+    height: 31.14px;
+}
+.nkar2text9{
+    width: 256.15px;
+    height: 255.8px;
+    margin-left: 16.71px;
+}
+.mardkomp{
+    width: 256.15px;
+    height: 199.08px;
+    border-radius: 5.57px;
+}
+.text9imej2{
+    height: 123.55px;
+    width: 220.65px;
+    background-color: #F5F7FA ;
+    text-align: center;
+    border-radius: 5.57px;
+    position: relative;
+    bottom: 80px;
+    left: 17.75px;
+    padding: 11.14px;   
+}
+.what{
+    color: #717171;
+    font-size: 13.92px;
+    height: 59px;
+    width:198.38px ;
+}
+.nkar3text9{
+    width: 256.15px;
+    height: 255.8px;
+    margin-left: 16.71px;
+}
+.mardkomp2{
+    width: 256.15px;
+    height: 199.08px;
+    border-radius: 5.57px;
+}
+.text9imej3{
+    height: 123.55px;
+    width: 220.65px;
+    background-color: #F5F7FA ;
+    text-align: center;
+    border-radius: 5.57px;
+    position: relative;
+    bottom: 80px;
+    left: 17.75px;
+    padding: 11.14px;    
+}
+.revamping{
+    color: #717171;
+    font-size: 13.92px;
+    height: 59px;
+    width:198.38px ;
+}
+.mas10{
+    width: 1002.34px;
+    height: 438.53px;
+    margin-top: 61.08px;
+}
+.pellentesqueget{
+    background-color:#F5F7FA ;
+    width: 1002.34px;
+    height: 209.31px;
+    
+}
+.pellentesque{
+    width: 617.41px;
+    height: 106px;
+    font-size: 44.55px;
+    color: #263238;
+    text-align: center;
+    margin-left: 192.46px;
+}
+.getdemo{
+    background-color: #4CAF4F;
+    color: white;
+    height: 36.49px;
+    width: 124.25px;
+    margin-left: 439.04px;
+    margin-top: 22.27px;
+    border-radius: 2.78px;
+    font-size: 11.14px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.verj{
+    background-color: #263238;
+    width: 1002.34px;
+    height: 229.21px;
+    display: flex;
+}
+.verjimej{
+    width: 243.62px;
+    height: 132.18px;
+    margin-top: 44.55px;
+    margin-left: 114.85px;
+}
+.logotext2{
+    display: flex;
+    width: 132.95px;
+    height: 20.65px;
+}
+.logo2verj{
+    width: 30.12px;
+    height: 20.65px;
+}
+.nexcent2{
+    color: white;
+    width: 95.94px;
+    height: 17.78px;
+    position: relative;
+    bottom: 3px;
+}
+.textverjpoqr{
+    width: 243.62px;
+    height: 33.57px;
+    margin-top: 27.84px;
+
+}
+.textverjpoqr > p {
+    font-size: 9.74px;
+    color: #F5F7FA;
+}
+.allrights{
+    margin-top: 5.57px;
+}
+.poqrnkarner{
+    margin-top: 27.84px;
+    width:  122.51px;
+    height:  22.27px;
+}
+.verjiaxyusaky{
+    width: 442px;
+    height: 140.12px;
+    margin-left: 87.01px;
+    margin-top: 44.55px;
+    display: flex;
+}
+.axyusak1{
+    width: 111.37px;
+    height: 140.12px;
+}
+.company{
+    width: 111.37px;
+    height: 20px;
+    color: #FFFFFF;
+    font-size: 13.92px;
+}
+.hrefnery > a {
+    color: #F5F7FA;
+    font-size: 9.74px;
+}
+.axyusak2{
+    width: 111.37px;
+    height: 140.12px;
+    margin-left: 20.88px;
+}
+.axyusak2 > a {
+    color: #F5F7FA;
+    font-size: 9.74px;
+    
+}
+.hrefnery{
+    margin-top: 16.71px;
+}
+.axyusak3{
+    width: 177.5px;
+    height: 64.55px;
+    margin-left: 20.88px;
+}
+.emile{
+    margin-top: 16.71px;
+    width: 177.5px;
+    height: 27.84px;
+    border-radius: 5.57px;
+    background-color: rgb(83, 82, 82);
+    color: #D9DBE1;
+}
